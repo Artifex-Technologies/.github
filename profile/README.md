@@ -31,4 +31,6 @@ Everything is written to be quick on modest hardware, down to a Raspberry Pi whe
 
 Testers, bug reports and fixes are all welcome. Open an issue or a discussion on whichever project you care about. Some of it is still rough, and I'd rather hear about it.
 
+If you'd like to support the work, you can [sponsor me on GitHub](https://github.com/sponsors/ChymaeraLabs). Everything stays free and open source either way.
+
 Licensed MPL-2.0 unless a repo says otherwise.
