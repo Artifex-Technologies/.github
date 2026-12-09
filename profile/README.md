@@ -2,9 +2,9 @@
 
 Open-source software for Linux that runs on your own computer, doesn't watch you, and doesn't need a subscription.
 
-Artifex is one person's answer to three annoyances: no CAD program on Linux I liked, car tuning tools that only ran on Windows, and a Linux desktop that worked but wasn't nice to use. So I'm building the pieces myself, and they fit together: an operating system, the desktop it runs, a CAD program, a tuning tool, a security watcher, a local assistant, and a few tools I needed along the way.
+Artifex is the answer to a few of my annoyances: no CAD program on Linux I liked, car tuning tools that only ran on Windows and limited versions on Linux, and alternating amongst several Desktop Environments just to settle. So I'm building the pieces with some help from Claude, and they fit together: an operating system, the desktop it runs, a CAD program, a tuning tool, a security watcher, a local assistant, and a few tools I needed along the way.
 
-Everything is written to be quick on modest hardware, down to a Raspberry Pi where it makes sense. Most of it is Rust. I design and test it on my own machines; Claude does a lot of the building with me.
+Everything is written to be quick on modest hardware, down to a Raspberry Pi (hopefully, yet to test: Pi3 & Pi5) where it makes sense. Most of it is Rust. I design and test it on my own machines.
 
 ## Start here
 
